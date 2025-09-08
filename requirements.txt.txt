@@ -1,0 +1,3 @@
+# run on terminal 
+
+pip freeze > requirements.txt
